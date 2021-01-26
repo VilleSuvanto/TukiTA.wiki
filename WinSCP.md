@@ -51,13 +51,12 @@ Asennuksen yhteenveto.
 
 ![](https://github.com/VilleSuvanto/TukiTA/blob/main/pic/k%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
-1. 
-2.
-3.
-4.
-5.
-6.
-7.
+1. Otsikkopalkki 
+2. Valikkorivi
+3. Painikepalkki
+4. Istuntovälilehdet
+5. Oman koneen kansiot
+6. ftp palvelimen kansiot  
 
 
 
