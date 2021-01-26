@@ -21,7 +21,7 @@ Hyväksy lisenssi.
 1. Valitse käyttöliittymän muoto.
 2. Jatka eteenpäin.
 
-´´´
+```
 Destination location:
       C:\Program Files (x86)\WinSCP
 
@@ -44,7 +44,7 @@ Additional tasks:
 
 Initial user settings (can be changed later)
       Commander
-´´´
+```
 
 ## Käyttöliitymä
 
