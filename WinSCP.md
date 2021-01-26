@@ -55,7 +55,7 @@ Asennuksen yhteenveto.
 2. Salaus tyyppi
 3. Palvelimen nimi
 4. Portti
-5. Käyttäjä tunnus
+5. Käyttäjätunnus
 6. Salasana
 7. Kirjaudu palveluun
 
