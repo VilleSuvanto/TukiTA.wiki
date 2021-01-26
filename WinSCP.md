@@ -45,6 +45,7 @@ Additional tasks:
 Initial user settings (can be changed later)
       Commander
 ```
+Asennuksen yhteenveto.
 
 ## Käyttöliitymä
 
