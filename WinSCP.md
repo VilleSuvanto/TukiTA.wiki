@@ -47,9 +47,17 @@ Initial user settings (can be changed later)
 ```
 Asennuksen yhteenveto.
 
-## Käyttöliitymä
+## Käyttöliittymä
 
 ![](https://github.com/VilleSuvanto/TukiTA/blob/main/pic/k%C3%A4ytt%C3%B6liittym%C3%A4.png)
+
+1. 
+2.
+3.
+4.
+5.
+6.
+7.
 
 
 
