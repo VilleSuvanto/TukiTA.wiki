@@ -51,13 +51,13 @@ Asennuksen yhteenveto.
 
 ![](https://github.com/VilleSuvanto/TukiTA/blob/main/pic/login.png)
 
-1. 
-2.
-3.
-4.
-5.
-6.
-7.
+1. Protokollan valinta
+2. Salaus tyyppi
+3. Palvelimen nimi
+4. Portti
+5. Käyttäjä tunnus
+6. Salasana
+7. Kirjaudu palveluun
 
 ## Käyttöliittymä
 
